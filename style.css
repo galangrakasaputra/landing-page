@@ -1,0 +1,291 @@
+body {
+        padding-top: 0;
+        margin: 0;
+    }
+    .navbar {
+        z-index: 1030;
+    }
+    
+    /* CSS untuk Section Why Digital Marketing */
+    .why-digital-marketing-section {
+        position: relative;
+        padding-top: 5rem; 
+        padding-bottom: 5rem;
+        background-color: #1a1a1a; 
+        overflow: hidden;
+        z-index: 10;
+        background-image: url('bc-home.png'); 
+        background-repeat: no-repeat; 
+        background-size: cover;
+        background-position: center; /* Tambahkan agar gambar tidak bergeser */
+    }
+
+    @media (max-width: 767.98px) {
+        .why-digital-marketing-section .btn-outline-light {
+            /* Mengubah border dan teks dari light (putih) menjadi dark (hitam) */
+            color: #ffffff !important;          /* Warna Teks Hitam (atau text-dark) */
+            border-color: #ffffff !important;   /* Warna Border Hitam */
+            background-color: transparent !important; /* Pastikan latar belakang transparan */
+        }
+        
+        /* Optional: Mengubah efek hover di mode seluler */
+        .why-digital-marketing-section .btn-outline-light:hover {
+            background-color: transparent !important; /* Background hitam saat hover */
+            color: #ffffff !important;              /* Teks putih saat hover */
+        }
+    }
+
+    /* Container untuk visual di kolom kiri */
+    .visual-container {
+        min-height: 350px; 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    @media (min-width: 768px) {
+    /* Menargetkan gambar ponsel di kolom visual */
+        .visual-container img.img-fluid {
+            /* Membalikkan efek img-fluid untuk desktop */
+            max-width: none !important; /* Menonaktifkan max-width: 100% */
+            width: auto !important;     /* Menonaktifkan width: 100% */
+        }
+    }
+
+    /* Pengaturan Responsif Ukuran Font Besar */
+
+    /* Default (Mobile/Sangat Kecil) */
+    .why-digital-marketing-section .huge-title {
+        /* Menggunakan unit relatif (vw: viewport width) untuk ukuran font */
+        font-size: 11vw !important; /* Akan mengecil seiring kecilnya layar */
+        line-height: 1;
+    }
+    .why-digital-marketing-section p.large-text {
+        font-size: 1.3rem !important; /* Menggunakan rem untuk ukuran paragraf */
+    }
+
+    /* Medium Devices (Desktop/Tablet) */
+    @media (min-width: 768px) {
+        .visual-container {
+            height: 100%; 
+        }
+        .why-digital-marketing-section .row {
+            min-height: 500px; 
+        }
+        .hero-section h1 {
+            font-size: 5rem !important; 
+        }
+        /* Ukuran font besar di desktop */
+        .why-digital-marketing-section .huge-title {
+            font-size: 80px !important; /* Kembali ke ukuran tetap di layar besar */
+        }
+    }
+
+    /* --- Pengaturan Web Safe Font untuk Semua Teks Terkait --- */
+    /* Terapkan font web safe ke semua elemen yang relevan */
+    .huge-title,
+    .large-text,
+    .btn {
+        /* Font Stack Web Safe */
+        font-family: Arial, Helvetica, sans-serif; 
+    }
+
+
+    /* --- Penyesuaian Responsif Ukuran Teks (HUGE TITLE) --- */
+
+    /* Default (Ukuran Layar Kecil, Mobile) */
+    .huge-title {
+        /* Menggunakan font-size yang lebih kecil dari display-4 */
+        font-size: 2.5rem; 
+    }
+
+    /* Untuk perangkat Medium ke atas (e.g., Tablet) */
+    @media (min-width: 768px) {
+        .huge-title {
+            /* Kembali ke ukuran display-4 Bootstrap atau lebih besar */
+            font-size: 3.5rem; 
+        }
+    }
+
+    /* Untuk perangkat Large ke atas (e.g., Desktop) */
+    @media (min-width: 992px) {
+        .huge-title {
+            /* Ukuran yang lebih besar untuk dampak visual */
+            font-size: 4.5rem; 
+        }
+    }
+
+
+    /* --- Penyesuaian Responsif Ukuran Teks (LARGE TEXT/Paragraph) --- */
+
+    /* Default (Ukuran Layar Kecil, Mobile) */
+    .large-text {
+        font-size: 1rem; /* Ukuran standar */
+    }
+
+    /* Untuk perangkat Medium ke atas (e.g., Tablet/Desktop) */
+    @media (min-width: 768px) {
+        .large-text {
+            font-size: 1.15rem; /* Sedikit lebih besar untuk readability di layar besar */
+        }
+    }
+
+    .no-wrap-text {
+    /* Mencegah teks untuk pindah baris */
+        white-space: nowrap;
+    }
+
+/* (Opsional, untuk menangani overflow saat layar sangat kecil) */
+    @media (max-width: 576px) {
+        .huge-title {
+            /* Memungkinkan scroll horizontal jika teks terlalu besar untuk layar mobile */
+            /* Pastikan elemen induk yang menampung konten ini memiliki overflow-x: auto */
+            min-width: min-content; 
+        }
+    }
+
+    /* Terapkan Margin Bottom di Layar Kecil (Mobile) */
+    .bc-home {
+        /* Margin bawah, misalnya 40px */
+        margin-bottom: 25%; 
+    }
+
+    /* Hilangkan Margin Bottom di Layar Medium (md) ke atas (Desktop) */
+    @media (min-width: 768px) {
+        .bc-home {
+            margin-bottom: 0 !important; /* Gunakan !important jika ada styling Bootstrap lain yang menimpanya */
+        }
+    }
+
+    #eksplorasi {
+        background-color: #161616; /* Latar belakang hitam untuk section */
+        color: white; /* Teks default putih */
+    }
+    #eksplorasi .h2 { /* JELAJAHI >> */
+        color: #adb5bd !important; /* text-secondary */
+        letter-spacing: 2px;
+    }
+    #eksplorasi .h1 { /* DIVISION OF MEDIA GROUP */
+        color: white !important;
+        font-family: 'Anton', sans-serif; /* Jika Anda memuat font Anton */
+    }
+
+    .division-card {
+        position: relative;
+        background-color: #1a1a1a; /* Latar belakang gelap untuk kartu */
+        border-radius: 15px; /* Rounded-xl */
+        overflow: hidden; /* Penting untuk efek mask */
+        cursor: pointer;
+        transition: transform 0.3s ease-out, box-shadow 0.3s ease-out, background-color 0.3s ease-out;
+        min-height: 400px; /* Tinggi minimal kartu */
+        display: flex; /* Untuk menempatkan konten di bawah */
+        flex-direction: column; /* Konten di bawah */
+        justify-content: flex-end; /* Konten di bawah */
+        padding-bottom: 20px; /* Padding untuk teks di bawah */
+        border-top: none !important; /* Hapus border-top lama */
+    }
+
+    /* Efek hover untuk kartu */
+    .division-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0.5rem 1rem rgba(255, 255, 255, 0.15) !important;
+        background-color: #2a2a2a;
+    }
+
+    /* Konten gambar/visual di dalam kartu */
+    .division-card-visual {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        /* Ini adalah bagian kunci untuk efek visual seperti gambar */
+        /* Anda mungkin perlu aset gambar SVG atau PNG dengan transparansi */
+        /* Contoh sederhana dengan overlay/gradien */
+        background-blend-mode: overlay;
+        opacity: 0.8;
+        transition: opacity 0.3s ease-out;
+    }
+    .division-card:hover .division-card-visual {
+        opacity: 1;
+    }
+    
+    /* Overlay gelap di bagian bawah untuk keterbacaan teks */
+    .division-card-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 50%; /* Tingginya bisa disesuaikan */
+        background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0));
+        pointer-events: none; /* Agar tidak menghalangi klik pada div */
+        transition: height 0.3s ease-out;
+    }
+
+    /* Teks judul RADDINE. MULTIMEDIA. dll. */
+    .division-card-title {
+        position: relative; /* Agar z-index bekerja di atas overlay */
+        z-index: 10;
+        font-family: 'Anton', sans-serif; /* Jika ada */
+        font-size: 1.8rem; /* Ukuran yang lebih besar */
+        font-weight: bold;
+        margin-bottom: 5px;
+        letter-spacing: -1px;
+    }
+
+    /* Paragraf deskripsi di bawah judul */
+    .division-card-description {
+        position: relative;
+        z-index: 10;
+        font-size: 0.8rem;
+        color: #adb5bd; /* Warna abu-abu */
+        margin-bottom: 10px;
+    }
+
+    /* Tombol Panah */
+    .division-card-arrow {
+        position: absolute;
+        bottom: 20px; /* Jarak dari bawah */
+        right: 20px; /* Jarak dari kanan */
+        z-index: 10;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1px solid white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.2rem;
+        transition: transform 0.3s ease-out;
+    }
+    .division-card-arrow i {
+        transform: rotate(45deg); /* Default panah ke kanan atas */
+        transition: transform 0.3s ease-out;
+    }
+    /* Efek saat card diklik/expanded */
+    .division-card.expanded .division-card-arrow i {
+        transform: rotate(225deg); /* Panah ke kiri bawah saat expanded */
+    }
+
+    /* Container untuk konten tambahan yang muncul saat diklik */
+    .hidden-content {
+        height: 0;
+        overflow: hidden;
+        transition: height 0.3s ease-out, padding 0.3s ease-out;
+        padding-left: 20px;
+        padding-right: 20px;
+        position: relative;
+        z-index: 10;
+    }
+    .division-card.expanded .hidden-content {
+        height: auto; /* Mengungkap konten */
+        padding-top: 15px; /* Tambahkan padding setelah expanded */
+        padding-bottom: 15px;
+    }
+    .division-card.expanded .division-card-overlay {
+        height: 100%; /* Overlay bisa lebih tinggi saat expanded */
+        background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.5));
+    }

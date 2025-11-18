@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lighter Media Group - ARISE AND BE LIGHTER</title>
+    <!-- Memuat Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Gaya Kustom untuk Tampilan Lebih Estetik (Monokrom) */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f0f0; /* Latar Belakang Abu-abu Sangat Terang */
+        }
+        .hero-section {
+            /* TINGGI PENUH VIEWPORT (100vh) */
+            height: 100vh;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .division-card {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .division-card:hover {
+            transform: translateY(-5px);
+            /* Mengganti warna shadow dengan abu-abu gelap */
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        .btn-primary {
+            transition: background-color 0.3s ease, transform 0.1s ease;
+        }
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        /* Gaya untuk container gambar HP */
+        .phone-background {
+            /* Placeholder URL ini untuk gambar di dalam bingkai HP (tidak berubah) */
+            background-image: url('bc-phone-new.png');
+            background-size: contain; /* Agar gambar HP menyesuaikan ukuran container */
+            background-repeat: no-repeat;
+            background-position: center;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        /* Gaya untuk Latar Belakang Seluruh Section WHY DIGITAL MARKETING */
+        /* === HARAP GANTI URL BERIKUT DENGAN GAMBAR LATAR BELAKANG SECTION YANG BARU ANDA UNGGAH === */
+        .why-digital-bg {
+            /* Placeholder URL sementara. Ganti dengan URL gambar Anda! */
+            background-image: url('bc-home.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Efek paralaks ringan */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+     <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-gray-900">Lighter Media Group</div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-600 hover:text-black transition duration-200 font-medium">Home</a>
+                <a href="#about" class="text-gray-600 hover:text-black transition duration-200 font-medium">About Us</a>
+                <a href="#eksplorasi" class="text-gray-600 hover:text-black transition duration-200 font-medium">Eksplorasi</a>
+                <a href="#contact" class="px-4 py-2 bg-gray-900 text-white rounded-full hover:bg-black transition duration-200">Contact</a>
+            </nav>
+            <button class="md:hidden text-gray-600">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Hero Section --><section id="home" class="hero-section text-white relative bg-cover bg-center bg-fixed"
+                style="background-image: url('https://lightermediagroup.com/wp-content/uploads/2025/01/Home-1.png');">
+
+            <!-- Overlay dihilangkan agar gambar terlihat jelas --><div class="absolute inset-0 bg-black opacity-10"></div>
+            <!-- Konten Hero: Diletakkan di atas Overlay (z-10) --><div class="text-center max-w-4xl mx-auto px-4 z-10">
+                <h1 class="text-6xl md:text-8xl font-black mb-4 tracking-tight">ARISE AND BE LIGHTER</h1>
+                <p class="text-xl md:text-2xl font-light opacity-90 mt-4">Partner digital Anda dalam membangun media digital bagi bisnis.</p>
+            </div>
+        </section>
+
+        <!-- Section 2: WHY DIGITAL MARKETING (Diperbarui dengan Latar Belakang Gambar) -->
+        <section id="why-digital-marketing" class="text-white py-20 relative z-20 overflow-hidden">
+
+            <!-- Container Gambar Latar Belakang Section -->
+            <!-- Ganti URL di style .why-digital-bg di atas untuk mengubah gambar ini -->
+            <div class="absolute inset-0 z-0 why-digital-bg"></div>
+
+            <div class="phone-background relative z-10"></div>
+            
+            <!-- Latar belakang abstrak titik-titik kecil dipertahankan (z-10, di atas gambar, di bawah konten) -->
+            
+            <!-- Konten Section (Diatur z-20 agar berada di atas semua overlay) -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <!-- Konten Gambar (Kiri) -->
+                    <!-- <div class="relative flex justify-center items-center h-full min-h-[300px] md:min-h-[400px]"> -->
+                        <!-- Div dengan gambar HP sebagai background (statis) -->
+                        <!-- Ikon Media Sosial Animasi telah dihapus -->
+                    <!-- </div> -->
+
+                    <!-- Konten Teks (Kanan) -->
+                    <div class="md:text-left text-center">
+                        <h2 class="text-sm font-bold uppercase tracking-wider mb-2">WHY DIGITAL</h2>
+                        <h2 class="text-5xl md:text-6xl font-black mb-4 tracking-tight">MARKETING</h2>
+                        <p class="mt-4 text-xl text-gray-300 max-w-xl md:max-w-none mx-auto">Mengapa Digital Marketing? Dunia semakin digital. Untuk bisnis Anda tetap relevan dan berkembang, kehadiran *online* adalah suatu keharusan. Memungkinkan Anda menjangkau lebih banyak pelanggan, mengukur kinerja dengan lebih akurat.</p>
+                        <a href="#" class="mt-8 inline-flex items-center justify-center px-8 py-3 border-2 border-white text-base font-medium rounded-full text-white hover:bg-white hover:text-gray-900 transition duration-200">
+                            READ MORE
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Who We Are & What We Do --><section id="about" class="py-20 bg-white relative z-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center border-t border-gray-200 pt-10">
+                    <div class="p-6 bg-gray-50 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">WHO WE ARE?</h3>
+                        <p class="text-gray-600">Lighter Media Group menjadi *partner* digital dalam membangun media digital bagi bisnis.</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">WHAT WE DO?</h3>
+                        <p class="text-gray-600">Lighter Media Group adalah perusahaan yang bergerak di bidang jasa media digital yang mengutamakan *excellent service* sebagai *value* utama.</p>
+                    </div>
+                </div>
+
+                <!-- Stats Section --><div class="mt-16 grid grid-cols-3 gap-4 text-center">
+                    <div class="p-6 border-r border-gray-200">
+                        <p class="text-5xl font-extrabold text-gray-900">0 +</p>
+                        <p class="mt-2 text-lg font-medium text-gray-500">CLIENT</p>
+                    </div>
+                    <div class="p-6 border-r border-gray-200">
+                        <p class="text-5xl font-extrabold text-gray-900">0 +</p>
+                        <p class="mt-2 text-lg font-medium text-gray-500">PARTNERSHIP</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-5xl font-extrabold text-gray-900">0 Y</p>
+                        <p class="mt-2 text-lg font-medium text-gray-500">BUSINESS</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Division of Media Group -->
+        <section id="eksplorasi" class="py-20 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-sm font-semibold text-gray-600 uppercase tracking-wider mb-2">JELAJAHI >></h2>
+                <p class="mt-2 text-4xl font-extrabold text-gray-900 mb-12">DIVISION OF MEDIA GROUP</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+                    <div class="division-card p-6 bg-white rounded-xl shadow-md border-t-4 border-gray-900">
+                        <div class="text-3xl mb-3">🤝</div>
+                        <h4 class="text-xl font-bold mb-2">RADDINE.</h4>
+                        <p class="text-sm text-gray-600">Partnership terpercaya Anda, memberikan *excellent branding service*.</p>
+                    </div>
+                    <div class="division-card p-6 bg-white rounded-xl shadow-md border-t-4 border-gray-500">
+                        <div class="text-3xl mb-3">📸</div>
+                        <h4 class="text-xl font-bold mb-2">MULTIMEDIA.</h4>
+                        <p class="text-sm text-gray-600">Memberikan jasa dokumentasi terbaik untuk kebutuhan *event* Anda.</p>
+                    </div>
+                    <div class="division-card p-6 bg-white rounded-xl shadow-md border-t-4 border-gray-900">
+                        <div class="text-3xl mb-3">📈</div>
+                        <h4 class="text-xl font-bold mb-2">LGTR DIGIMARK.</h4>
+                        <p class="text-sm text-gray-600">Pelayanan jasa terbaik untuk *digital marketing* Anda.</p>
+                    </div>
+                    <div class="division-card p-6 bg-white rounded-xl shadow-md border-t-4 border-gray-500">
+                        <div class="text-3xl mb-3">🎓</div>
+                        <h4 class="text-xl font-bold mb-2">LIGHTER ACADEMY.</h4>
+                        <p class="text-sm text-gray-600">Memberikan pelatihan SDM yang berkualitas dengan *skill* yang teruji.</p>
+                    </div>
+                    <div class="division-card p-6 bg-white rounded-xl shadow-md border-t-4 border-gray-900">
+                        <div class="text-3xl mb-3">🌟</div>
+                        <h4 class="text-xl font-bold mb-2">EIKYO.</h4>
+                        <p class="text-sm text-gray-600">Memberikan *management influencer* dan *talent* yang terpercaya.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (Dummy) --><section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-sm font-semibold text-gray-600 uppercase tracking-wider mb-2 text-center">JELAJAHI >></h2>
+                <p class="mt-2 text-4xl font-extrabold text-gray-900 mb-12 text-center">OURS PROJECT</p>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                    <!-- Placeholder Project Images --><div class="rounded-lg overflow-hidden shadow-lg aspect-square bg-gray-200 flex items-center justify-center">
+                        <p class="text-gray-500 text-xs">Project 1</p>
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-lg aspect-square bg-gray-200 flex items-center justify-center">
+                        <p class="text-gray-500 text-xs">Project 2</p>
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-lg aspect-square bg-gray-200 flex items-center justify-center">
+                        <p class="text-gray-500 text-xs">Project 3</p>
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-lg aspect-square bg-gray-200 flex items-center justify-center">
+                        <p class="text-gray-500 text-xs">Project 4</p>
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-lg aspect-square bg-gray-200 flex items-center justify-center">
+                        <p class="text-gray-500 text-xs">Project 5</p>
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-lg aspect-square bg-gray-200 flex items-center justify-center">
+                        <p class="text-gray-500 text-xs">Project 6</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section --><section class="py-16 bg-gray-900 text-white text-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold mb-4">BE PARTNERSHIP WITH US NOW!</h2>
+                <a href="#contact" class="btn-primary inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full text-white bg-gray-900 hover:bg-black md:py-4 md:text-lg md:px-10 shadow-lg">
+                    CONTACT US NOW
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Form Section --><section id="contact" class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+
+                <!-- Contact Form --><div class="md:col-span-2 bg-white p-8 rounded-xl shadow-lg">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">GET IN TOUCH WITH US!</h2>
+                    <form action="#" method="POST" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Nama</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-gray-900 focus:border-gray-900">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" name="email" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-gray-900 focus:border-gray-900">
+                        </div>
+                        <div>
+                            <label for="purpose" class="block text-sm font-medium text-gray-700">Contact Purpose</label>
+                            <select id="purpose" name="purpose" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-gray-900 focus:border-gray-900">
+                                <option>Partnership</option>
+                                <option>Feedback</option>
+                                <option>Question</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Pesan</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-gray-900 focus:border-gray-900"></textarea>
+                        </div>
+                        <button type="submit" class="w-full btn-primary px-4 py-3 bg-gray-900 text-white font-semibold rounded-lg hover:bg-black shadow-md">
+                            Send
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Department List --><div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">DEPARTMENT OF MEDIA GROUP</h3>
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-center space-x-3">
+                            <span class="text-gray-900 font-bold text-lg">LGTR DIGITAL MARKETING</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="text-gray-900 font-bold text-lg">EIKYO MANAGEMENT</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="text-gray-900 font-bold text-lg">LIGHTER ACADEMY</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="text-gray-900 font-bold text-lg">RADDINE</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="text-gray-900 font-bold text-lg">LIGHTER MULTIMEDIA</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer --><footer class="bg-gray-900 text-white py-8 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>&copy; 2024 Lighter Media Group. ARISE AND BE LIGHTER.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
